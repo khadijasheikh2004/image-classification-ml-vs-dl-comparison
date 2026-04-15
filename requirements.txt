@@ -1,0 +1,7 @@
+kaggle
+psutil
+opencv-python
+tensorflow
+scikit-learn
+numpy
+pandas
